@@ -14,11 +14,12 @@
 `git status`
 
 
-## Déposer sur le dépo:
+## Créer du contenu:
 `git add .`
 
 `git commit -m "raison du commit"`
 
 `git status`
 
+## Déposer sur le dépo:
 `git push`
