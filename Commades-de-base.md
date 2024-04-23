@@ -16,6 +16,9 @@
 
 ## Déposer sur le dépo:
 `git add .`
+
 `git commit -m "raison du commit"`
+
 `git status`
+
 `git push`
