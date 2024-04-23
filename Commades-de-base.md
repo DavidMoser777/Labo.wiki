@@ -19,6 +19,4 @@
 
 `git commit -m "raison du commit"`
 
-`git status`
-
 `git push`
