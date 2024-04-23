@@ -62,7 +62,7 @@ nothing added to commit but untracked files present (use "git add" to track)
 ## Créer du contenu:
 `git add .`
 
-`git commit -m "raison du commit"`
+`git commit -m "feat: add help page"`
 
 ```bash
 [main 242c077] feat: add help page
