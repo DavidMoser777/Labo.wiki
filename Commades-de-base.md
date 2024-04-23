@@ -1,20 +1,20 @@
-## Fork un dépot:
+## Fork un répertoire:
 ![fork](https://github.com/DavidMoser777/Labo/assets/93717280/71f2f530-702f-4a83-adf7-2825251eee79)
 
 
-## Cloner dépot:
+## Cloner le répertoire:
 `git clone https://github.com/DavidMoser777/Labo.git`
 
-## Savoir d’où vient le depot: 
+## Savoir d’où vient le répertoire: 
 `git remote -v`
 
-## Ajouter upstream (source du dépot):
+## Ajouter upstream (source du répertoire):
 `git remote add upstream https://github.com/CPNV-ES-MON1/Labo.git`
 
 ## pull upstream:
 `git pull upstream main`
 
-## Savoir l'état du dépot:
+## Savoir l'état du répertoire:
 `git status`
 
 
@@ -25,5 +25,5 @@
 
 `git status`
 
-## Déposer sur le dépot:
+## Déposer sur le répertoire:
 `git push`
