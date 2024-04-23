@@ -5,13 +5,14 @@
 ## Cloner le répertoire:
 `git clone https://github.com/DavidMoser777/Labo.git`
 
-`Cloning into 'Labo'...`
-`remote: Enumerating objects: 3, done.`
-`remote: Counting objects: 100% (3/3), done.`
-`remote: Compressing objects: 100% (2/2), done.`
-`remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0`
-`Receiving objects: 100% (3/3), done.`
-
+'''bash
+Cloning into 'Labo'...
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0
+Receiving objects: 100% (3/3), done.
+'''
 ## Savoir d’où vient le répertoire: 
 `git remote -v`
 
